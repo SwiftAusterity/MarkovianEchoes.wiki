@@ -17,6 +17,8 @@ Observing actions contributes meaning to the observer (persona) but that contrib
 
 The Markovian Engine will merge a context or set of contexts with an entity's existing full set of context.
 
+The mutation of context is a very important element to the process. Each context within the entity's full set of contexts can get altered based on the verbs and decorations they already know.
+
 # Akashic Record
 
 Each Persona keeps its own Akashic Record which is a full set of things the persona has done and observed. It will be used to convey memories for human players assuming the Persona.
