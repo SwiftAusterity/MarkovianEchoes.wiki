@@ -1,7 +1,10 @@
 # Homepage
 Existence
+
 Persists; Combines; Evolves
+
 That which exists creates echoes that all which will exist experience; feel; are shaped by
+
 Exist (link)
 
 # About
