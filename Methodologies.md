@@ -34,9 +34,11 @@ Then the first word following the last known decorator will become a new Thing a
 
 Conjuncture mainly uses conjunctions to identify and link decorations. The speech element is more robust as it is more interested in cross-referencing elements.
 
-### Speech
+### Input
 
-### Actions
+Speech and Action follow the same rules as raw but the reference word logics are applied first.
+
+### Reference Words
 
 And - Creates a situation where 2 things can be logically referenced into existence. For existing things may create a new thing (one is known) and they will share context or will simply share context between them (if both are known)
 
