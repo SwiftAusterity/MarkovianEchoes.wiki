@@ -28,7 +28,7 @@ _improvements_: stuff not done yet in the code but probably should be. No differ
 
 ## Speech
 1. Collate individual words and split by separators, punctuation and space (wordlist) _possibly pull out separate sentences and comma lists of adjectives or targets_
-2. _Search through the observer's context and brand any context in the wordlist as such
+2. _Search through the observer's context and brand any context in the wordlist as such_
 3. _Search through the current place for the place's name, things and personas and brand each word in the wordlist as such_
 4. _Search for all Places in the universe and brand those words as such_
 5. _For all foreign places mentioned, create a linking context to those places in this place_
