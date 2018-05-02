@@ -23,7 +23,7 @@ _improvements_: stuff not done yet in the code but probably should be. No differ
 9. _Isolate and create unknown decorators from known things preceded by unknown words in those collections_
 11. Create unknown Things as the last word in any collection
 12. Add the new context to the observer
-13. Apply _or remove_ decorators to the target based on the verb-decorator logic
+13. Apply or remove decorators to the target based on the verb-decorator logic
 
 **Construction of output**: An action is outputted to observers in white text with a random but not typed in effect as: {0} {1}, Actor, action text
 
