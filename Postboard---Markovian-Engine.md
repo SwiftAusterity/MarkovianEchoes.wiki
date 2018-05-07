@@ -13,14 +13,14 @@ _improvements_: stuff not done yet in the code but probably should be. No differ
 
 ## Actions
 1. Collate individual words and split by separators, punctuation and space (wordlist) _possibly pull out separate sentences and comma lists of adjectives or targets_
-2. _Search through the observer's context and brand any context in the wordlist as such_
-3. _Search through the current place for the place's name, things and personas and brand each word in the wordlist as such_
+2. Search through the observer's context and brand any context in the word list as such
+3. Search through the current place for the place's name, things and personas and brand each word in the wordlist as such
 4. Cut out self-identifiers (I, me, etc)
-5. _Search for known verbs by the observer_
-6. _If there are no known verbs_ declare the first word a verb no matter what it already is.
-7. _If the verb is already an entity but not a known verb make it a new verb and add the entities decorator list to it_
-8. _Split wordlist into individual collections "split" by known entity words and the unknown or decorators that precede them_
-9. _Isolate and create unknown decorators from known things preceded by unknown words in those collections_
+5. Search for known verbs by the observer
+6. If there are no known verbs declare the first word a verb no matter what it already is.
+7. If the verb is already an entity but not a known verb make it a new verb and add the entities decorator list to it
+8. Split wordlist into individual collections "split" by known entity words and the unknown or decorators that precede them
+9. Isolate and create unknown decorators from known things preceded by unknown words in those collections
 11. Create unknown Things as the last word in any collection
 12. Add the new context to the observer
 13. Apply or remove decorators to the target based on the verb-decorator logic
