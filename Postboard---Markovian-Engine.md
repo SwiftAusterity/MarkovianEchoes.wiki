@@ -29,12 +29,12 @@ _improvements_: stuff not done yet in the code but probably should be. No differ
 
 ## Speech
 1. Collate individual words and split by separators, punctuation and space (wordlist) _possibly pull out separate sentences and comma lists of adjectives or targets_
-2. _Search through the observer's context and brand any context in the wordlist as such_
-3. _Search through the current place for the place's name, things and personas and brand each word in the wordlist as such_
-4. _Search for all Places in the universe and brand those words as such_
-5. _For all foreign places mentioned, create a linking context to those places in this place_
-6. _For all present entities apply or remove decorators (if decorator is on mentioned thing, remove it otherwise apply)_
+2. Search through the observer's context and brand any context in the word list as such
+3. Search through the current place for the place's name, things and personas and brand each word in the word list as such
+4. Search for all Places in the universe and brand those words as such
+5. For all foreign places mentioned, create a linking context to those places in this place
+6. For all present entities apply or remove decorators (if decorator is on mentioned thing, remove it otherwise apply)
 7. Cut out self-identifiers (I, me, etc)
-8. _Generate a new Place using the target word and convey meaning to it from the actor_
+8. Generate a new Place using the target word and convey meaning to it from the actor
 
 **Construction of output**: Speech is outputted to observers in Blue text normal oriented with a typed-in effect as: {0} says "{1}", Actor, action text
