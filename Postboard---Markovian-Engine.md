@@ -24,6 +24,12 @@ Split the input by *sentences* using period + space, question mark, semicolon, e
 8. Typify remaining unknown words as adjectives
 * In subsequent sentences do pronoun replacement using prior sentence subject/object
 
+## Current comma split regexes
+word, word, word, word- ([a-zA-Z0-9_.-]+)((,|,\s)[a-zA-Z0-9_.-]+)+
+word, word, word and word- ([a-zA-Z0-9_.-]+)((,|,\s)[a-zA-Z0-9_.-]+)+(\sand\s)([a-zA-Z0-9_.-]+)
+word, word, word, and word ([a-zA-Z0-9_.-]+)((,|,\s)[a-zA-Z0-9_.-]+)+(,\sand\s)([a-zA-Z0-9_.-]+)
+word and word and word and word- ([a-zA-Z0-9_.-]+)((\sand\s)[a-zA-Z0-9_.-]+)+
+
 ## Actions
 1. Collate individual words and split by separators, punctuation and space (wordlist) _possibly pull out separate sentences and comma lists of adjectives or targets_
 2. Search through the observer's context and brand any context in the word list as such
