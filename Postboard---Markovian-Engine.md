@@ -11,6 +11,19 @@ _improvements_: stuff not done yet in the code but probably should be. No differ
 
 **Decorator Opposites**: Decorators can gain opposite status to other decorators if they are used in a removal verb along with the decorator.
 
+## Parsing Order
+Split the input by *sentences* using period + space, question mark, semicolon, excl mark, and "and <verb>" using known context
+*PER SENTENCE*
+1. isolate known word clusters (think proper names of things like "The Rock" and "Jonathan Swift")
+2. Isolate comma lists using regex ("word, word, word", "word, word and word", "word, word, and word", "word and word and word")
+3. split the rest
+4. Scan comma list clusters and typify unknown words using known words in their cluster
+5. Typify all split phrases from known context (verb, entity(noun), adjective, numerical/amount adjective)
+6. If missing verb, find an unknown early word and mark it as the verb
+7. if missing subject/object find an unknown late word and mark it as an entity/noun
+8. Typify remaining unknown words as adjectives
+* In subsequent sentences do pronoun replacement using prior sentence subject/object
+
 ## Actions
 1. Collate individual words and split by separators, punctuation and space (wordlist) _possibly pull out separate sentences and comma lists of adjectives or targets_
 2. Search through the observer's context and brand any context in the word list as such
